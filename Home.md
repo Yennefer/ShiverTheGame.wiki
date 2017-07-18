@@ -12,7 +12,11 @@ The player's goal is to survive for as many days as she can.
 * Git (+ git large file storage for resources versioning https://git-lfs.github.com/)
 ## Development schedule
 19.07.17 Prototyping: map, player, other game objects
+***
+
 20.07.17 Player's movement, interaction with objects
+***
+
 21.07.17 Input from mobile controls, first Android build
 22.07.17 Balansing player and resources parameters
 23.07.17 Making playable demo (adding gui, controls, assets)
