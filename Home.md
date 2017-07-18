@@ -1,5 +1,5 @@
 # Game overview
-"Shiver" is a mobile survival game about a human lost in the snowy forest.
+"Shiver" is a mobile survival game about a human lost in the snowy forest. Wiki would be updated constantly during development process.
 ## Where does the game take place?
 Game is taking place in an endless Siberian woods full of dangers the player has to overcome. Every day brings more and more challenges and makes it essential to the player to carefully manage that little resources and advantages that this harsh world can provide.
 ## What does player control?
