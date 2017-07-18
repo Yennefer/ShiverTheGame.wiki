@@ -1,2 +1,2 @@
-# GENERAL FEATURES
-# GAME PLAY
+# General features
+# Gameplay
