@@ -2,9 +2,6 @@
 # World feature #2
 # The physical world
 ## Overview
-## Key Locations
-## Travel
-## Scale
 ## Objects
 ## Weather
 ## Day and night
