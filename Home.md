@@ -11,22 +11,18 @@ The player's goal is to survive for as many days as she can.
 * Unity 3D (v.5.6.0)
 * Git (+ git large file storage for resources versioning https://git-lfs.github.com/)
 ## Development schedule
-19.07.17 Prototyping: map, player, other game objects
-***
-
-20.07.17 Player's movement, interaction with objects
-***
-
-21.07.17 Input from mobile controls, first Android build
-22.07.17 Balansing player and resources parameters
-23.07.17 Making playable demo (adding gui, controls, assets)
-24.07.17 Reserved day + brainstorm: how to create a required atmosphere with visual art and sound effects
+* 19.07.17 Prototyping: map, player, other game objects
+* 20.07.17 Player's movement, interaction with objects
+* 21.07.17 Input from mobile controls, first Android build
+* 22.07.17 Balansing player and resources parameters
+* 23.07.17 Making playable demo (adding gui, controls, assets)
+* 24.07.17 Reserved day + brainstorm: how to create a required atmosphere with visual art and sound effects
 First playable demo
-25.07.17 to be added
-26.07.17 to be added
-27.07.17 to be added
-28.07.17 to be added
-29.07.17 to be added
-30.07.17 to be added
-31.07.17 to be added
+* 25.07.17 to be added
+* 26.07.17 to be added
+* 27.07.17 to be added
+* 28.07.17 to be added
+* 29.07.17 to be added
+* 30.07.17 to be added
+* 31.07.17 to be added
 Completed game build
