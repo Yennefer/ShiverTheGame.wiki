@@ -1,4 +1,3 @@
-# Overview
 # World feature #1
 # World feature #2
 # The physical world
