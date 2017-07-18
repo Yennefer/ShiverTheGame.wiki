@@ -1,7 +1,7 @@
-# OVERVIEW
-# WORLD FEATURE #1
-# WORLD FEATURE #2
-# THE PHYSICAL WORLD
+# Overview
+# World feature #1
+# World feature #2
+# The physical world
 ## Overview
 ## Key Locations
 ## Travel
@@ -10,6 +10,6 @@
 ## Weather
 ## Day and night
 ## Time
-# RENDERING SYSTEM
-# CAMERA
-# GAME ENGINE
+# Rendering system
+# Camera
+# Game engine
