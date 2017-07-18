@@ -8,4 +8,4 @@ The playable character in the game - woodsman Vasiliy. One night he was kidnaped
 The players goal is to survive for as many days as she can.
 ## What instruments and tools would be used for creating the game?
 * Unity 3D (v.5.6.0)
-* Git (+ git large file storage https://git-lfs.github.com/)
+* Git (+ git large file storage for resources versioning https://git-lfs.github.com/)
