@@ -17,7 +17,7 @@ The player's goal is to survive for as many days as she can.
 * 22.07.17 Balansing player and resources parameters
 * 23.07.17 Making playable demo (adding gui, controls, assets)
 * 24.07.17 Reserved day + brainstorm: how to create a required atmosphere with visual art and sound effects
-First playable demo
+* First playable demo
 * 25.07.17 to be added
 * 26.07.17 to be added
 * 27.07.17 to be added
@@ -25,4 +25,4 @@ First playable demo
 * 29.07.17 to be added
 * 30.07.17 to be added
 * 31.07.17 to be added
-Completed game build
+* Completed game build
