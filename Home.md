@@ -8,6 +8,6 @@ That's a first thing that comes to mind, this concept should be deliberated.
 ## What is the main goal of the player?
 The player's goal is to survive for as many days as she can.
 ## What instruments and tools would be used for creating the game?
-* Unity 3D (v.2017.1.1f1)
+* Unity 3D
 * Git
 ## Development schedule
